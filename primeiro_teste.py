@@ -7,6 +7,11 @@ def soma(primeiro,segundo):
     else:
         print('Não somamos números negativos.')
         return None
+    
+def diferenca(diminuindo,subtrativo):
+
+    pass
+
 
 while True:
     print('\nBen-vindo a nossa calculadora\n')
