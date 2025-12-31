@@ -13,6 +13,11 @@ def diferenca(diminuindo,subtrativo):
     pass
 
 
+def divisao(divisor,dividendo):
+    
+    pass
+
+
 while True:
     print('\nBen-vindo a nossa calculadora\n')
     print('===============================\n')
