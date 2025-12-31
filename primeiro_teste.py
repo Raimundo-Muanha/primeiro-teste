@@ -14,8 +14,13 @@ def diferenca(diminuindo,subtrativo):
 
 
 def divisao(divisor,dividendo):
-    
+
     pass
+
+def mult(fact1,fact2):
+
+    pass
+
 
 
 while True:
